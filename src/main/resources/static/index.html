@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carbon Footprint Calculator | EcoTrack</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="glass-container">
+        <header>
+            <h1>Carbon Footprint Calculator</h1>
+            <p>Calculate your environmental impact and take steps towards sustainability.</p>
+        </header>
+
+        <main>
+            <form id="footprintForm">
+                <div class="input-grid">
+                    <div class="input-group">
+                        <label for="electricity">Electricity (kWh/month)</label>
+                        <input type="number" id="electricity" name="electricity" placeholder="e.g. 250" required min="0"
+                            step="any">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="petrol">Petrol (Liters/month)</label>
+                        <input type="number" id="petrol" name="petrol" placeholder="e.g. 50" required min="0"
+                            step="any">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="gas">Natural Gas (m³/month)</label>
+                        <input type="number" id="gas" name="gas" placeholder="e.g. 30" required min="0" step="any">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="waste">Waste (kg/month)</label>
+                        <input type="number" id="waste" name="waste" placeholder="e.g. 15" required min="0" step="any">
+                    </div>
+
+                </div>
+
+                <button type="submit" id="calculateBtn">
+                    <span>Calculate footprint</span>
+                    <div class="btn-shine"></div>
+                </button>
+            </form>
+
+            <div id="resultCard" class="result-card hidden">
+                <h3>Your Monthly Impact</h3>
+                <div class="emission-value">
+                    <span id="totalEmissions">0.00</span>
+                    <small>kg CO2e</small>
+                </div>
+                <div class="comparison">
+                    <p id="comparisonText">That's roughly equivalent to planting 0 trees.</p>
+                </div>
+                <button id="resetBtn" class="secondary-btn">New Calculation</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 EcoTrack Carbon Calculator</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
